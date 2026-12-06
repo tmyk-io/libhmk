@@ -91,6 +91,12 @@
     "initial_rest_value": 2300,
     "initial_bottom_out_threshold": 1200
   },
+  "switch": {
+    "travel_mm": 2.8
+  },
+  "actuation": {
+    "actuation_point": 91
+  },
   "layout": {
     "labels": [],
     "keymap": [

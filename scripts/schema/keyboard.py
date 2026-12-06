@@ -87,6 +87,13 @@ class KeyboardCalibration(BaseModel):
     initial_bottom_out_threshold: NonNegativeInt
 
 
+# Switch Configuration
+class KeyboardSwitch(BaseModel):
+    # Total travel of the switches in millimeters. Used by the web configurator
+    # to display distances in millimeters.
+    travel_mm: PositiveFloat = 4.0
+
+
 # Wear leveling Configuration
 class KeyboardWearLeveling(BaseModel):
     # Size of the virtual persistent storage in bytes. There must be enough RAM of this size to hold the entire virtual storage.
@@ -129,6 +136,7 @@ class Keyboard(BaseModel):
     hardware: KeyboardHardware
     analog: KeyboardAnalog
     calibration: KeyboardCalibration
+    switch: KeyboardSwitch = Field(default_factory=KeyboardSwitch)
     wear_leveling: KeyboardWearLeveling | None = None
     layout: KeyboardLayout
     # Default keymap

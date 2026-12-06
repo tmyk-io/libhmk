@@ -62,6 +62,7 @@ def keyboard_metadata_def():
         "numDynamicKeystrokeMaxBindings": kb_json.keyboard.num_dynamic_keystroke_max_bindings,
         "numMacroNodes": kb_json.keyboard.num_macro_nodes,
         "numCombos": kb_json.keyboard.num_combos,
+        "switchTravel": kb_json.switch.travel_mm,
         "layout": kb_json.layout.model_dump(exclude_none=True),
         "defaultKeymaps": utils.resolve_default_keymaps(kb_json),
     }

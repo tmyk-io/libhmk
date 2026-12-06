@@ -151,7 +151,7 @@ build_flags.define("DEFAULT_KEYMAPS", utils.to_c_array(default_keymaps))
 if kb_json.actuation is not None:
     actuation = kb_json.actuation
     if actuation.actuation_point is not None:
-        build_flags.define("ACTUATION_POINT", actuation.actuation_point)
+        build_flags.define("DEFAULT_ACTUATION_POINT", actuation.actuation_point)
 
 # Add source build flags
 env.Append(BUILD_FLAGS=build_flags.get_flags())
